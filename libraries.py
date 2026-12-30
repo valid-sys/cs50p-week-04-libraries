@@ -24,7 +24,7 @@ def main():
     print("\n")
 
     # 4- requests & JSON:
-    response = requests.get("https://.com")
+    response = requests.get("https://appspot.com")
     data = response.json()
 
     print(data["setup"])
