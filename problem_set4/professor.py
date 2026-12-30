@@ -1,5 +1,6 @@
 import random
 
+
 def main():
     level = get_level()
     score = 0
@@ -27,14 +28,16 @@ def main():
 
     print(f"Score: {score}")
 
+
 def get_level():
     while True:
         try:
             level = int(input("Level: "))
-            if level in:
+            if level in (1, 2, 3):
                 return level
         except ValueError:
             pass
+
 
 def generate_integer(level):
     if level == 1:
@@ -45,6 +48,7 @@ def generate_integer(level):
         return random.randint(100, 999)
     else:
         raise ValueError
+
 
 if __name__ == "__main__":
     main()
