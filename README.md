@@ -19,7 +19,7 @@ pip install emoji pyfiglet inflect requests
 
 ## How to Run
 ```bash
-python problem_set04/emojize.py
+python3 problem_set04/emojize.py
 ```
 
 ## Example Output
