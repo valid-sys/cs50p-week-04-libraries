@@ -9,7 +9,7 @@ Lecture practice scripts and Problem Set 4 solutions covering standard library m
   - `adieu.py` — Formats a list of names into a grammatically correct farewell using `inflect`.
   - `game.py` — Implements a number-guessing game with `random` and input validation.
   - `professor.py` — Generates a 10-question addition quiz with three tries per problem.
-  - `bitcoin.py` — Fetches live Bitcoin prices via the CoinDesk API using `requests` and calculates total cost.
+  -   - `bitcoin.py` — Fetches live Bitcoin prices via the CoinCap API using `requests` and calculates total cost.
 
 ## Requirements
 Install the third-party libraries used in this week's scripts:
