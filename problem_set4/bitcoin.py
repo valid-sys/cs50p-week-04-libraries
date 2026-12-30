@@ -1,5 +1,7 @@
+import os
 import sys
 import requests
+
 
 def main():
     if len(sys.argv) != 2:
@@ -10,17 +12,20 @@ def main():
     except ValueError:
         sys.exit("Command-line argument is not a number")
 
+    api_key = os.getenv("COINCAP_API_KEY", "YOUR_API_KEY")
+    url = f"https://rest.coincap.io/v3/assets/bitcoin?apiKey={api_key}"
+
     try:
-        response = requests.get(
-            "https://coincap.io"
-        )
+        response = requests.get(url)
+        response.raise_for_status()
         data = response.json()
         price = float(data["data"]["priceUsd"])
-    except requests.RequestException:
+    except (requests.RequestException, KeyError, ValueError):
         sys.exit("Request failed")
 
     total = bitcoins * price
     print(f"${total:,.4f}")
+
 
 if __name__ == "__main__":
     main()
