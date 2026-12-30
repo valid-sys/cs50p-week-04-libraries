@@ -7,7 +7,7 @@ import requests
 def main():
     # 1- sys.argv:
     if len(sys.argv) < 2:
-        sys.exit("Usage: python week4_cs50p.py <your_name|target>")
+        sys.exit("Usage: python3 week4_cs50p.py <your_name|target>")
 
     name = sys.argv[1].title()
 
