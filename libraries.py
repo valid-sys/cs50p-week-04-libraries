@@ -23,13 +23,17 @@ def main():
         time.sleep(1)
     print("\n")
 
-    # 4- requests & JSON:
-    response = requests.get("https://the_target.com")
-    data = response.json()
+      # Placeholder endpoint on purpose: replace with a JSON API before running.
+    url = "https://the_target.com"
+    try:
+        response = requests.get(url, timeout=5)
+        response.raise_for_status()
+        data = response.json()
+    except requests.RequestException as err:
+        sys.exit(f"Placeholder request failed as expected: {err}")
+    except ValueError:
+        sys.exit("Response was not valid JSON.")
 
-    print(data["setup"])
-    time.sleep(2)
-    print(f"-> {data['punchline']}")
 
 
 if __name__ == "__main__":
